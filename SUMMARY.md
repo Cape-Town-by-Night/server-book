@@ -23,10 +23,6 @@
 * [Rulings and Clarifications](getting-started/rulings/README.md)
   * [Extra Animal Stat Blocks](getting-started/rulings/animal-rules.md)
 
-***
-
-* [Pippy](pippy.md)
-
 ## Material Availability
 
 * [Predator Types](material-availability/predator-types.md)
@@ -42,3 +38,7 @@
 * [Bloodlines](material-availability/bloodlines.md)
 * [UNDER CONSTRUCTION - NOT FOR PLAYER CONSUMPTION](material-availability/under-construction-not-for-player-consumption/README.md)
   * [Sect War Rules](material-availability/under-construction-not-for-player-consumption/sect-war-rules.md)
+
+## Pippy Documentation
+
+* [Page 1](pippy-documentation/page-1.md)
