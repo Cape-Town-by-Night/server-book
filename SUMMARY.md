@@ -23,6 +23,10 @@
 * [Rulings and Clarifications](getting-started/rulings/README.md)
   * [Extra Animal Stat Blocks](getting-started/rulings/animal-rules.md)
 
+***
+
+* [Pippy](pippy.md)
+
 ## Material Availability
 
 * [Predator Types](material-availability/predator-types.md)
